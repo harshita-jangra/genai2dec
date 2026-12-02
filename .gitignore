@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+output/
+extracted_text.txt
+output.txt
+.DS_Store
